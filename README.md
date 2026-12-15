@@ -1,23 +1,32 @@
-# Flag Quiz — Website
+# Flag Quiz - World Flags Trivia
 
-Static landing page for the Flag Quiz iOS app (no build step). Served by GitHub Pages.
+![Flag Quiz](assets/icon.png)
 
-```
-index.html                 Landing page (hero, features, screenshots, CTA)
-privacy-policy.html        Privacy Policy (linked from the App Store listing)
-terms-and-conditions.html  Terms & Conditions
-app-ads.txt                AdMob seller verification — keep at the site root
-site.webmanifest           Icons for "Add to Home Screen"
-assets/
-  css/site.css             Shared styles (light + dark mode)
-  icons/                   favicon-16/32, apple-touch-icon (180), icon-192/512
-  img/screen-*.jpg         App Store screenshots, resized to 600px wide
-  flags/*.svg              Flags for the hero background (copied from the app)
-  en/                      Original App Store screenshots
-```
+> **Guess every flag in the world with quick rounds, smart hints and a daily challenge.**
 
-Local preview: `python3 -m http.server 8765` → http://localhost:8765
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6754269937)
 
-New screenshots: put them in `assets/en/`, then
-`sips --resampleWidth 600 -s format jpeg -s formatOptions 80 <file> --out assets/img/screen-N.jpg`.
-New icon: replace `assets/icon.png` (1024×1024) and regenerate `assets/icons/` with `sips -z <size> <size>`.
+## Key Features
+
+- **Daily Challenge**: The same 10 flags for everyone, every day. One shot, so make it count.
+- **Classic**: Three lives. Keep answering until they run out and see how far you get.
+- **Timer & Survival**: 60 seconds on the clock, or start with 15 and earn time with every right answer.
+- **Smart hints**: Stuck? Reveal the continent or remove two wrong answers with 50:50.
+- **Flag Atlas**: Browse every flag, search by name and filter by continent.
+- **Streaks & stats**: Build answer streaks, beat your high scores and track your accuracy.
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screen-1.png" alt="Home screen with daily challenge and game modes" width="23%">
+  <img src="assets/screen-2.png" alt="Classic mode question with a flag and four answers" width="23%">
+  <img src="assets/screen-3.png" alt="Timer mode question" width="23%">
+  <img src="assets/screen-4.png" alt="Survival mode question" width="23%">
+</p>
+
+## Legal & Support
+
+- [Landing Page](index.html)
+- [Privacy Policy](privacy-policy.html)
+- [Terms & Conditions](terms-and-conditions.html)
+- **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
